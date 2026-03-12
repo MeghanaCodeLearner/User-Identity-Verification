@@ -1,0 +1,27 @@
+<div class="main-container">
+    <div class="card-container">
+        <h1>Username Availability Checker</h1>
+
+        <input
+            type="text"
+            [formControl]="usernameControl"
+            placeholder="Enter username"
+        />
+
+        <p *ngIf="status() === 'idle'">
+            Start typing a username
+        </p>
+
+        <p *ngIf="status() === 'checking'">
+            Checking availability...
+        </p>
+
+        <p *ngIf="status() === 'available'" style="color:green">
+            Username is available
+        </p>
+
+        <p *ngIf="status() === 'taken'" style="color:red">
+            Username already taken
+        </p>
+    </div>
+</div>
