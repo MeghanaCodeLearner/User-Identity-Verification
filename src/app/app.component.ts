@@ -6,7 +6,6 @@ import { UsernameCheckerComponent } from './components/username-checker/username
   standalone: true,
   imports: [UsernameCheckerComponent],
   template: `
-    <!-- <h1>User Availability Checker</h1> -->
     <app-username-checker></app-username-checker>
   `
 })
